@@ -83,12 +83,39 @@ f1-tyre-strategy-ml/
 
 ## How to run
 
+Python 3.10 or newer is required; Python 3.13 is recommended and tested.
+First clone the repository and move into its root:
+
 ```bash
 git clone https://github.com/harshmakadia19/f1-tyre-strategy-ml.git
 cd f1-tyre-strategy-ml
-python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+```
 
+Create and activate a virtual environment. On macOS/Linux:
+
+```bash
+python3.13 -m venv .venv
+source .venv/bin/activate
+```
+
+On Windows:
+
+```powershell
+py -3.13 -m venv .venv
+.venv\Scripts\Activate.ps1
+```
+
+Then, with the environment activated, install and check dependencies:
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python -m pip check
+```
+
+Download the race data and run the experiments:
+
+```bash
 python -m scripts.download_data    # ~5 min, writes data/raw/*.parquet
 python -m scripts.run_all          # ~8 min on 4 cores, writes reports/results/*.csv
 jupyter notebook notebooks/        # open 01 ... 05 (they read the cached results)
@@ -97,6 +124,16 @@ jupyter notebook notebooks/        # open 01 ... 05 (they read the cached result
 * Add `--retune` to `run_all` to repeat the hyper-parameter search.
 * In each modelling notebook, set `RECOMPUTE = True` to re-run the experiments inside the notebook.
 * To download with FastF1 directly instead of the archive, use `src.data_loader.load_race_fastf1(season, round)`.
+
+### Troubleshooting
+
+If `python -m scripts.download_data` reports `ModuleNotFoundError: No module
+named 'scripts'`, run the command from the repository root and check that
+`scripts/download_data.py` exists. If it is missing, check `git status` for an
+unfinished rebase or an older/incomplete checkout, and switch to a complete
+project revision before retrying. Use the activated virtual environment's
+`python` executable; the commands above use `python -m pip` to keep package
+installation tied to that same interpreter.
 
 ## Data
 

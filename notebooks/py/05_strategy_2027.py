@@ -251,4 +251,4 @@ save_plotly(fig, "05_strategy_families"); fig.show()
 # * The simulator is deliberately simple: no traffic, no safety cars, no undercut/overcut, no tyre warm-up, no team-specific pace. Real teams also choose one-stops to protect track position, which the simulator does not value.
 # * Degradation multipliers scale the 2026 *predicted* curves uniformly; Pirelli's 2027 change targets **thermal** degradation, which will hit hot circuits and soft compounds harder than a uniform factor implies.
 # * Scaling only the lap-time loss hardly changes the optimum; the switch to two stops comes mainly from **shorter usable tyre life**. For Pirelli's 2027 goal this suggests that *how long a tyre lasts* matters more than *how fast it fades*.
-* Compound offsets in 2026 are tiny, which itself is a finding: with the 2026 cars, fresh softer tyres barely pay back their extra wear in the race.
+# * Compound offsets in 2026 are tiny, which itself is a finding: with the 2026 cars, fresh softer tyres barely pay back their extra wear in the race.
