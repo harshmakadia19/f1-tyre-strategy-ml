@@ -1,0 +1,19 @@
+# Python >= 3.10 (tested on 3.13)
+numpy>=1.26
+pandas>=2.1
+pyarrow>=14
+requests>=2.31
+scipy>=1.11
+scikit-learn>=1.4
+xgboost>=2.0
+imbalanced-learn>=0.12
+shap>=0.44
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.18
+fastf1>=3.3          # optional direct back end; data comes from FastF1 either way
+joblib>=1.3
+jupyter
+nbformat
+nbconvert
+ipykernel
