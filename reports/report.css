@@ -1,0 +1,29 @@
+@page { size: Letter; margin: 1in 0.9in; }
+body { font-family: Arial, "Liberation Sans", Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.45; color: #1a1a1a; max-width: 6.9in; margin: auto; }
+h1 { font-size: 16pt; text-align: center; margin: 0 0 0.6em; }
+h2 { font-size: 13pt; margin: 1.4em 0 0.4em; padding-bottom: 3px; border-bottom: 1.5px solid #257de0; page-break-after: avoid; }
+h3 { font-size: 11pt; margin: 1.1em 0 0.3em; page-break-after: avoid; }
+p { text-align: left; margin: 0.5em 0; orphans: 3; widows: 3; }
+ul, ol { margin: 0.4em 0 0.4em 1.2em; padding-left: 0.6em; }
+li { margin: 0.2em 0; }
+table { border-collapse: collapse; margin: 0.8em auto; font-size: 9pt; page-break-inside: avoid; }
+caption { caption-side: top; font-size: 9pt; font-weight: bold; padding-bottom: 4px; text-align: left; }
+th, td { border-bottom: 1px solid #c8c8c8; padding: 4px 8px; text-align: left; vertical-align: top; }
+thead th { border-top: 1.5px solid #333; border-bottom: 1.5px solid #333; background: #f3f6fa; }
+tbody tr:last-child td { border-bottom: 1.5px solid #333; }
+figure { margin: 1em auto; text-align: center; page-break-inside: avoid; }
+figure img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+figcaption { font-size: 9pt; color: #333; margin-top: 4px; text-align: left; }
+code { font-family: inherit; font-style: italic; background: none; padding: 0; }
+.cover { text-align: center; page-break-after: always; padding-top: 2.4in; }
+.cover .title { font-size: 21pt; font-weight: bold; line-height: 1.3; color: #111; }
+.cover .subtitle { font-size: 13pt; margin-top: 0.7em; color: #444; }
+.cover .meta { font-size: 11.5pt; margin-top: 2.3in; line-height: 1.9; color: #222; }
+.abstract { background: #f5f7fa; border-left: 4px solid #257de0; padding: 8px 14px; margin: 0.6em 0 1em; font-size: 10pt; }
+.refs p { padding-left: 2.2em; text-indent: -2.2em; margin: 0.35em 0; }
+math { font-size: 102%; }
+math[display="block"] { margin: 0.6em 0; }
+.keep { page-break-inside: avoid; }
+table { width: 100%; }
+td:first-child, th:first-child { min-width: 1.9in; }
+td, th { white-space: normal; }
