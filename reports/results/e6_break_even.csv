@@ -1,0 +1,21 @@
+circuit,break_even_m,reason,break_even_m_fixed_life,reason_fixed_life
+Monaco,1.0,2-stop faster,1.0,2-stop faster
+Austrian,1.05,2-stop faster,1.05,2-stop faster
+Hungarian,1.2,1-stop impossible,1.95,2-stop faster
+Dutch,1.2,1-stop impossible,,beyond +100%
+Mexico City,1.2,1-stop impossible,,beyond +100%
+Canadian,1.25,1-stop impossible,,beyond +100%
+Singapore,1.35,1-stop impossible,,beyond +100%
+Miami,1.4,2-stop faster,,beyond +100%
+Australian,1.45,1-stop impossible,,beyond +100%
+Spanish,1.45,1-stop impossible,,beyond +100%
+Qatar,1.45,1-stop impossible,,beyond +100%
+Abu Dhabi,1.45,1-stop impossible,,beyond +100%
+Chinese,1.5,1-stop impossible,,beyond +100%
+United States,1.5,1-stop impossible,,beyond +100%
+Las Vegas,1.5,2-stop faster,,beyond +100%
+Japanese,1.55,1-stop impossible,,beyond +100%
+Italian,1.55,1-stop impossible,,beyond +100%
+Azerbaijan,1.55,2-stop faster,,beyond +100%
+British,1.6,1-stop impossible,,beyond +100%
+Belgian,1.9,1-stop impossible,,beyond +100%

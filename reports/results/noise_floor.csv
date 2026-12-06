@@ -1,0 +1,5 @@
+what,MAE (s)
+Lap-to-lap noise (pure randomness),0.2800490562061322
+Oracle: true line of every stint,0.35237157905132227
+XGBoost (E1),0.5710333384084684
+Mean baseline (E1),0.7507187098177411

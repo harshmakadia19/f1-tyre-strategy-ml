@@ -1,0 +1,30 @@
+{
+  "degradation": {
+    "Ridge": {
+      "alpha": 659.871107205407
+    },
+    "XGBoost": {
+      "colsample_bytree": 0.9165974558680822,
+      "learning_rate": 0.029812242770646535,
+      "max_depth": 3,
+      "min_child_weight": 40,
+      "n_estimators": 761,
+      "subsample": 0.8650089137415928
+    },
+    "Random Forest": {
+      "max_depth": 12,
+      "max_features": 0.5674996517121547,
+      "min_samples_leaf": 79
+    }
+  },
+  "pit": {
+    "XGBoost": {
+      "colsample_bytree": 0.762378215816119,
+      "learning_rate": 0.05407232133324004,
+      "max_depth": 3,
+      "min_child_weight": 27,
+      "n_estimators": 258,
+      "subsample": 0.7599443886861021
+    }
+  }
+}

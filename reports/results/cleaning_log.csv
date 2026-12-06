@@ -1,0 +1,12 @@
+rule,removed_total,2022,2023,2024,2025,2026
+Raw laps,0,23577,24422,26606,26692,25670
+1. Wet races (>5% laps on intermediate/wet),15204,3763,2858,3368,2632,2583
+2. Non-dry compound or rain during lap,1529,683,147,20,481,198
+3. Lap 1 (standing start),1981,338,398,419,400,426
+4. Pit-in and pit-out laps,6910,1297,1478,1349,1304,1482
+5. Yellow flag / SC / VSC / red flag,8191,2062,1364,1008,1480,2277
+6. Missing lap time or tyre data,227,74,2,0,0,151
+"7. Inaccurate, deleted or interpolated laps",1381,200,347,262,260,312
+8. Slower than 107% of stint median,102,20,40,24,4,14
+9. Stints with < 6 clean laps,1177,232,280,266,249,150
+Clean laps kept,90265,14908,17508,19890,19882,18077
